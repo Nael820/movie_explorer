@@ -1,4 +1,4 @@
-# Movie Explorer 🎬
+# Movie Explorer
 
 Application Flutter de recherche de films via l'API OMDb.
 
@@ -54,20 +54,20 @@ lib/
 ## Fonctionnalités
 
 ### Obligatoires
-- ✅ Recherche de films (titre, année, affiche)
-- ✅ Affichage des détails (description, acteurs, note IMDb)
-- ✅ Gestion des favoris (ajout/suppression/liste)
-- ✅ Icône ⭐ sur chaque film avec état visuel
-- ✅ Favoris partagés entre les écrans
-- ✅ Gestion d'état via **Provider** (sans duplication)
-- ✅ États UI : loading, erreur, liste vide
-- ✅ Architecture séparée (services / modèles / UI)
+- Recherche de films (titre, année, affiche)
+- Affichage des détails (description, acteurs, note IMDb)
+- Gestion des favoris (ajout/suppression/liste)
+- Icône ⭐ sur chaque film avec état visuel
+- Favoris partagés entre les écrans
+- Gestion d'état via **Provider** (sans duplication)
+- États UI : loading, erreur, liste vide
+- Architecture séparée (services / modèles / UI)
 
 ### Bonus
-- ✅ **Persistance locale** via `shared_preferences`
-- ✅ **Debounce** natif Dart (500ms via `Timer`)
-- ✅ **Mode sombre** avec persistance
-- ✅ **Animations** (fade, scale sur les étoiles, AnimatedSwitcher)
+- **Persistance locale** via `shared_preferences`
+- **Debounce** natif Dart (500ms via `Timer`)
+- **Mode sombre** avec persistance
+- **Animations** (fade, scale sur les étoiles, AnimatedSwitcher)
 
 ## Dépendances
 
